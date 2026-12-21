@@ -1,0 +1,6 @@
+<rss version="2.0"><channel><title>Sample engineering digest</title>
+<item><title>Choosing a message queue</title><link>https://example.org/queues</link>
+<description><![CDATA[Sponsored by <b>Example Labs</b>. Today we compare retry strategies.]]></description></item>
+<item><title>Measuring latency</title><link>https://example.org/latency</link>
+<description>We compared benchmarks from Example Labs.</description></item>
+</channel></rss>
