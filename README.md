@@ -22,6 +22,12 @@ The sample has two stories mentioning Example Labs. Only the first says “Spons
 
 Each row records the feed filename, original date, item title, source URL, signal type, matched wording and a short excerpt. Signal types are sponsor, partnership, affiliate and ad. A missing link leaves the source field blank. The CSV prefixes formula-like cells with an apostrophe.
 
+## Review matches in your browser
+
+Open the [review worksheet](https://timkeeeeeen.github.io/feed-disclosures/) or open `docs/index.html` locally with `review.js` beside it. Try the examples to see how a sentence denying sponsorship can still match the scanner.
+
+Open `review.csv`, check the source and record the brand and evidence before changing the decision. Filtering by Unreviewed hides rows as you classify them. Export the full CSV to save your decisions and notes. Reopen the export to resume. The worksheet keeps your data in memory and accepts files up to 10 MB. Following a source link opens the publisher's website.
+
 ## Coverage and limits
 
 The scanner looks for English phrases in titles, descriptions, summaries and content. It skips identical fields in the same item. Multiple phrases in one story may yield several rows. It does not transcribe audio, fetch linked pages, identify the sponsor automatically or detect every possible disclosure. A feed can include only part of an issue. A blank report does not rule out sponsorship.
