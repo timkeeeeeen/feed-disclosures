@@ -2,6 +2,10 @@
 
 Find sponsorship and affiliate wording in saved podcast and newsletter feeds. The Python CLI reads RSS 2.0 and Atom from disk and writes a CSV for manual review. There are no dependencies or network calls.
 
+## Scan a feed without Python
+
+Open the [browser scanner](https://timkeeeeeen.github.io/feed-disclosures/scan.html) and choose a saved UTF-8 RSS or Atom file. Export the matches and open the CSV in the review worksheet. The scanner processes one file locally, accepts up to 10 MB and stops if there are more than 5,000 matches. Use the CLI for larger batches. Both tools flag phrases for review, including possible denials of sponsorship.
+
 ## Try the included example
 
 Use Python 3.10 or later. Run these commands in the project folder.

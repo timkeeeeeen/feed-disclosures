@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Feed Disclosures | Scan RSS and Atom for sponsorships</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5ee;color:#173931;font:16px/1.55 system-ui,sans-serif}
+main,header,footer{width:min(1050px,92%);margin:auto}header,footer,.bar{display:flex;align-items:center;flex-wrap:wrap;gap:14px}header,footer{justify-content:space-between;padding:22px 0;border-bottom:1px solid #ccd6cd}footer{border-top:1px solid #ccd6cd;border-bottom:none;margin-top:42px;font-size:14px}
+a{color:#14614d;text-underline-offset:3px}header b{letter-spacing:.09em;text-transform:uppercase;font-size:14px}
+h1{font:normal clamp(38px,6vw,66px)/1.07 Georgia,serif;letter-spacing:-.04em;margin:42px 0 16px}p{max-width:720px}
+button,select,input,.choose{font:inherit;color:inherit;border:1px solid #98b3a5;border-radius:7px;padding:10px 14px;background:white;max-width:100%}
+button,.choose,select{cursor:pointer}button:hover,.choose:hover{box-shadow:0 2px 0 #173931}.choose,#save{background:#164838;color:white;border-color:#164838;font-weight:600}
+#file{width:1px;height:1px;position:absolute;opacity:0}#file:focus+.choose{outline:3px solid #da7300}
+#report{margin:25px 0 14px;padding:18px;border-radius:10px;background:#dcebe0;justify-content:space-between}
+article{padding:24px;border:1px solid #d0d9d0;border-radius:12px;background:white;margin:12px 0;overflow-wrap:anywhere}
+h2{font-size:21px;line-height:1.3;margin:7px 0}small{color:#47665d}blockquote{margin:20px 0;padding:10px 16px;background:#faf7ec;border-left:3px solid #d59c46}mark{background:#ffe2a8}
+label.field{font-size:14px;display:grid;gap:5px;flex:1 1 220px}label.field:last-child{flex:2 1 300px}#error{color:#9f3018}#error:empty{display:none}details{margin:18px 0}summary{cursor:pointer}code{overflow-wrap:anywhere}
+#report{gap:10px}#stats{flex:1 1 220px}button:disabled{opacity:.5;cursor:default}
+#name{overflow-wrap:anywhere}#cards{margin-bottom:28px}#example{font-weight:500}
+#more{margin-bottom:24px}footer{align-items:baseline}#file{clip-path:inset(50%)}[hidden]{display:none!important}
+</style></head><body>
+<header><b>Feed Disclosures</b><a href="./">Review worksheet →</a></header>
+<main><h1>Find sponsor disclosures</h1>
+<p>Choose a saved podcast or newsletter feed to find sponsorship, partnership, affiliate and ad language. Your browser reads the file locally.</p>
+<div class="bar"><input id="file" type="file" accept=".rss,.xml,.atom" aria-label="Choose RSS or Atom file"><label class="choose" for="file">Open a feed</label><button id="example">Try an example</button></div>
+<p><small>Use a UTF-8 RSS or Atom file you have permission to review. Up to 10 MB and 5,000 matches. No uploads.</small></p>
+<p id="error" role="alert"></p>
+<div class="bar" id="report"><strong id="stats" role="status">No feed loaded</strong><button id="save" disabled>Export review CSV</button></div>
+<small id="name"></small>
+<section id="cards" aria-label="Matched phrases"></section><button id="more" hidden>Show more</button>
+<h2>Check what the publisher disclosed</h2>
+<p>Read the sentence around each match. “This episode was not sponsored by” still triggers a match. Several phrases can describe the same deal. A feed may also omit part of a story or episode.</p>
+<p>Export your CSV and open it in the <a href="./">review worksheet</a> to label each match. For a comparison across newsletters and podcasts, see the <a href="https://b2binfluencer.marketing/research/sponsorship-index/">B2B Influencers sponsorship index</a>. It includes affiliate and partner mentions, so compare like categories before counting deals.</p>
+</main><footer><span>Feed Disclosures · Local scanner</span><a href="https://github.com/timkeeeeeen/feed-disclosures">Python version and sample RSS</a><a href="https://github.com/timkeeeeeen/feed-disclosures/discussions">Discuss feed formats</a></footer>
+<script src="scan.js"></script></body></html>

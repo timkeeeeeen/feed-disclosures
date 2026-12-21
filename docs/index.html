@@ -20,6 +20,7 @@ label.field{font-size:14px;display:grid;gap:5px;flex:1 1 220px}label.field:last-
 <header><b>Feed Disclosures</b><a href="https://github.com/timkeeeeeen/feed-disclosures">Python scanner &amp; sample feed</a></header>
 <main><h1>Review sponsor mentions</h1>
 <p>Read each excerpt, check the original issue or episode, then record what the publisher disclosed. A mention alone doesn’t establish payment.</p>
+<p>Starting with an RSS or Atom file? <a href="scan.html">Scan a feed in your browser</a>.</p>
 <div class="bar"><input id="file" type="file" accept=".csv,text/csv" aria-label="Open a CSV"><label class="choose" for="file">Open review CSV</label><button id="demo">Try three examples</button></div>
 <p><small>Files stay in your browser. Export your decisions before leaving. You can reopen the exported CSV here.</small></p>
 <details><summary>How to prepare the CSV</summary><p>Save a public RSS or Atom feed you have permission to review. From the scanner folder, run <code>python3 disclosures.py issues.xml &gt; review.csv</code>. Open that file here.</p><p>Compare wording with <a href="https://b2binfluencer.marketing/sponsorships/">disclosed creator deals</a>. See <a href="https://b2binfluencer.marketing/methodology/">how B2B Influencers checks its sources</a> before drawing conclusions. Matches can repeat within one issue. Count placements only after checking the original.</p></details>
